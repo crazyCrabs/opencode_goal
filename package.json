@@ -1,0 +1,29 @@
+{
+  "name": "opencode-goal",
+  "version": "0.1.0",
+  "description": "Persistent autonomous goals for opencode — /goal loops until complete, paused, or budget-limited",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/opencode-goal.js --target=bun --external @opencode-ai/plugin && esbuild src/tui.tsx --bundle --outfile=dist/opencode-goal-tui.tsx --format=esm --platform=node --target=node20 --loader:.tsx=tsx --jsx=preserve --external:@opentui/core --external:@opentui/solid --external:solid-js --external:@opencode-ai/plugin"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": ["opencode", "goal", "automation", "plugin"],
+  "license": "MIT",
+  "opencode": {
+    "tui": "./dist/opencode-goal-tui.tsx"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "devDependencies": {
+    "@opentui/solid": "^0.2.14",
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.28.0",
+    "solid-js": "^1.9.13",
+    "typescript": "^5.0.0"
+  }
+}

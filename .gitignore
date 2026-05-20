@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+AGENTS.md
+DESIGN.md
+.opencode-goal/
