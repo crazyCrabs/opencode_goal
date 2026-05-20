@@ -1,6 +1,10 @@
 # opencode-goal
 
+中文版本 README。English version: [README.en.md](README.en.md)
+
 opencode 持久化自主目标插件。agent 会在后台持续执行 `/goal` 设定的目标，直到完成、暂停、清除或预算耗尽。
+
+![goal 界面](./imgs/goal%20界面.png)
 
 ## 安装
 
